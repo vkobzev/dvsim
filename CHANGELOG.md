@@ -2,6 +2,54 @@
 
 <!-- version list -->
 
+## v1.60.0 (2026-12-10)
+
+### Features
+
+- Fall back to a built mode when the primary build mode isn't built
+  ([`2c11971`](https://github.com/lowRISC/dvsim/commit/2c11971382ec843d136d06c7046474cf2864ff2f))
+
+
+## v1.59.9 (2026-12-10)
+
+### Bug Fixes
+
+- Report a job that the scheduler killed as killed
+  ([`073f4cf`](https://github.com/lowRISC/dvsim/commit/073f4cfde1a79476c3827084ab461fa06244d26b))
+
+
+## v1.59.8 (2026-12-04)
+
+### Bug Fixes
+
+- Bump the python-deps group across 1 directory with 4 updates
+  ([`edb6624`](https://github.com/lowRISC/dvsim/commit/edb66242410e9730776b2c0fe98f0376433bed8f))
+
+
+## v1.59.7 (2026-12-04)
+
+### Bug Fixes
+
+- Bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the actions group
+  ([`a246d99`](https://github.com/lowRISC/dvsim/commit/a246d99fc998f72fffd6c82d85c3376530fa9719))
+
+
+## v1.59.6 (2026-11-20)
+
+### Bug Fixes
+
+- Bump the python-deps group with 2 updates
+  ([`81ba07b`](https://github.com/lowRISC/dvsim/commit/81ba07b943df3504bc144a36ba67e1a0ad3119c1))
+
+
+## v1.59.5 (2026-11-20)
+
+### Bug Fixes
+
+- Bump astral-sh/setup-uv from 10.3.2 to 10.3.3 in the actions group
+  ([`05c7c81`](https://github.com/lowRISC/dvsim/commit/05c7c810cd185d6e22437598bd59af98d86d2ee6))
+
+
 ## v1.59.4 (2026-11-12)
 
 ### Bug Fixes
